@@ -1,0 +1,11 @@
+album_id,artist,album_title,genre,format,price,stock
+1,Omar G2,Le Tour de Trance,Uplifting Trance,Vinyl,29.99,45
+2,Omar G2,Good Day,Uplifting Trance,Vinyl,34.99,30
+3,Omar G2,Echoes of Hope,Trance,CD,14.99,80
+4,Nyxara (GER),Falling,Progressive Trance,Vinyl,27.99,25
+5,Nyxara (GER),Cosmic Visions,House,Vinyl,24.99,18
+6,Daniele Ippolito,Face to Face,Trance,Vinyl,31.99,40
+7,Spacing,Drenched,Synthwave,Cassette,19.99,22
+8,Fromme,Summer Seems So,Techno,Vinyl,28.99,35
+9,Mekause,Sun,Electronic,Digital,11.99,999
+10,Destro,Transform,Electronic,CD,15.99,55
